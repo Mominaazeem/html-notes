@@ -95,4 +95,4 @@ It motivates me to continue improving and adding more lessons.
 
 ---
 
-Made with ❤️ by **Momina**
+Made with ❤️ by **Momina Azeem**

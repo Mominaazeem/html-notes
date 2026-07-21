@@ -30,7 +30,7 @@ In this course, you will learn:
 | No. | Lesson | Status |
 |-----|---------|--------|
 | 01 | What is HTML? | ✅ Completed |
-| 02 | HTML Boilerplate | ⬜ Coming Soon |
+| 02 | HTML Boilerplate | ✅ Completed |
 | 03 | HTML Heading Tags | ⬜ Coming Soon |
 | 04 | HTML Paragraph Tag | ⬜ Coming Soon |
 | 05 | HTML Comments | ⬜ Coming Soon |

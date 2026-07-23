@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Input Types & Extra Attributes</title>
+</head>
+<body>
+
+    <h1>HTML Input Types & Extra Attributes</h1>
+
+    <p>
+        HTML provides many different input types and attributes that make forms
+        more interactive and user-friendly.
+    </p>
+
+    <hr>
+
+    <h2>1. Color Input</h2>
+
+    <label for="color">Choose a Color:</label><br>
+    <input type="color" id="color">
+
+    <hr>
+
+    <h2>2. Range Input</h2>
+
+    <label for="volume">Volume:</label><br>
+    <input type="range" id="volume" min="0" max="100">
+
+    <hr>
+
+    <h2>3. Search Input</h2>
+
+    <label for="search">Search:</label><br>
+    <input type="search" id="search" placeholder="Search here">
+
+    <hr>
+
+    <h2>4. URL Input</h2>
+
+    <label for="website">Website:</label><br>
+    <input type="url" id="website" placeholder="https://example.com">
+
+    <hr>
+
+    <h2>5. Time Input</h2>
+
+    <label for="time">Select Time:</label><br>
+    <input type="time" id="time">
+
+    <hr>
+
+    <h2>6. Month Input</h2>
+
+    <label for="month">Select Month:</label><br>
+    <input type="month" id="month">
+
+    <hr>
+
+    <h2>7. Week Input</h2>
+
+    <label for="week">Select Week:</label><br>
+    <input type="week" id="week">
+
+    <hr>
+
+    <h2>8. Date and Time Input</h2>
+
+    <label for="datetime">Select Date and Time:</label><br>
+    <input type="datetime-local" id="datetime">
+
+    <hr>
+
+    <h2>9. Hidden Input</h2>
+
+    <p>
+        Hidden inputs are not visible on the webpage.
+        They are often used to send extra information with a form.
+    </p>
+
+    <form>
+        <input type="hidden" value="Student123">
+
+        <input type="submit" value="Submit Form">
+    </form>
+
+    <hr>
+
+    <h2>10. Image Submit Button</h2>
+
+    <p>
+        An image can also be used as a submit button.
+    </p>
+
+    <form>
+
+        <input
+            type="image"
+            src="Images/submit-button.png"
+            alt="Submit"
+            width="120">
+
+    </form>
+
+    <hr>
+
+    <h2>11. autocomplete Attribute</h2>
+
+    <input
+        type="text"
+        placeholder="Enter your name"
+        autocomplete="on">
+
+    <hr>
+
+    <h2>12. autofocus Attribute</h2>
+
+    <input
+        type="text"
+        placeholder="Cursor starts here"
+        autofocus>
+
+    <hr>
+
+    <h2>13. multiple Attribute</h2>
+
+    <label>Select Multiple Files:</label><br>
+
+    <input
+        type="file"
+        multiple>
+
+    <hr>
+
+    <h2>14. accept Attribute</h2>
+
+    <label>Upload an Image:</label><br>
+
+    <input
+        type="file"
+        accept=".jpg,.jpeg,.png">
+
+    <hr>
+
+    <h2>15. pattern Attribute</h2>
+
+    <label>Enter Only Letters:</label><br>
+
+    <input
+        type="text"
+        pattern="[A-Za-z]+">
+
+    <hr>
+
+    <h2>16. min, max and step</h2>
+
+    <label>Choose a Number:</label><br>
+
+    <input
+        type="number"
+        min="1"
+        max="100"
+        step="5">
+
+    <hr>
+
+    <h2>Summary</h2>
+
+    <ul>
+        <li><code>type="color"</code> lets users choose a color.</li>
+        <li><code>type="range"</code> creates a slider.</li>
+        <li><code>type="search"</code> creates a search field.</li>
+        <li><code>type="url"</code> accepts website addresses.</li>
+        <li><code>type="time"</code> lets users choose a time.</li>
+        <li><code>type="month"</code> selects a month.</li>
+        <li><code>type="week"</code> selects a week.</li>
+        <li><code>type="datetime-local"</code> selects a date and time.</li>
+        <li><code>type="hidden"</code> stores hidden information.</li>
+        <li><code>type="image"</code> uses an image as a submit button.</li>
+        <li><code>autocomplete</code> helps browsers fill saved information.</li>
+        <li><code>autofocus</code> places the cursor in a field automatically.</li>
+        <li><code>multiple</code> allows selecting more than one file.</li>
+        <li><code>accept</code> limits the types of files that can be uploaded.</li>
+        <li><code>pattern</code> validates input using a specific format.</li>
+        <li><code>min</code>, <code>max</code>, and <code>step</code> control numeric values.</li>
+    </ul>
+
+</body>
+</html>

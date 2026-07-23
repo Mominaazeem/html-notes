@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms (Advanced)</title>
+</head>
+<body>
+
+    <h1>HTML Forms (Advanced)</h1>
+
+    <p>
+        This page demonstrates advanced HTML form attributes such as
+        <code>action</code>, <code>method</code>, <code>required</code>,
+        <code>placeholder</code>, <code>readonly</code>,
+        <code>disabled</code>, <code>maxlength</code>,
+        <code>minlength</code>, <code>checked</code>, and
+        <code>selected</code>.
+    </p>
+
+    <hr>
+
+    <h2>Advanced Registration Form</h2>
+
+    <form action="submit.php" method="POST">
+
+        <label for="fullname">Full Name:</label><br>
+        <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            placeholder="Enter your full name"
+            required
+            maxlength="50">
+        <br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            required>
+        <br><br>
+
+        <label for="password">Password:</label><br>
+        <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Minimum 8 characters"
+            minlength="8"
+            required>
+        <br><br>
+
+        <label for="country">Country (Readonly):</label><br>
+        <input
+            type="text"
+            id="country"
+            name="country"
+            value="Pakistan"
+            readonly>
+        <br><br>
+
+        <label for="username">Username (Disabled):</label><br>
+        <input
+            type="text"
+            id="username"
+            name="username"
+            value="Not Available"
+            disabled>
+        <br><br>
+
+        <label>Gender:</label><br>
+
+        <input
+            type="radio"
+            id="male"
+            name="gender"
+            value="Male"
+            checked>
+
+        <label for="male">Male</label>
+
+        <input
+            type="radio"
+            id="female"
+            name="gender"
+            value="Female">
+
+        <label for="female">Female</label>
+
+        <br><br>
+
+        <label>Skills:</label><br>
+
+        <input
+            type="checkbox"
+            id="html"
+            name="skills"
+            value="HTML"
+            checked>
+
+        <label for="html">HTML</label><br>
+
+        <input
+            type="checkbox"
+            id="css"
+            name="skills"
+            value="CSS">
+
+        <label for="css">CSS</label><br>
+
+        <input
+            type="checkbox"
+            id="javascript"
+            name="skills"
+            value="JavaScript">
+
+        <label for="javascript">JavaScript</label>
+
+        <br><br>
+
+        <label for="city">City:</label><br>
+
+        <select id="city" name="city">
+
+            <option>Lahore</option>
+            <option selected>Islamabad</option>
+            <option>Karachi</option>
+            <option>Peshawar</option>
+
+        </select>
+
+        <br><br>
+
+        <input type="submit" value="Register">
+
+        <input type="reset" value="Reset">
+
+    </form>
+
+    <hr>
+
+    <h2>Summary</h2>
+
+    <ul>
+        <li><code>action</code> specifies where the form data is sent.</li>
+        <li><code>method</code> specifies how the data is sent.</li>
+        <li><code>placeholder</code> displays a hint inside an input field.</li>
+        <li><code>required</code> makes a field mandatory.</li>
+        <li><code>value</code> sets a default value.</li>
+        <li><code>readonly</code> prevents editing.</li>
+        <li><code>disabled</code> disables an input field.</li>
+        <li><code>maxlength</code> limits the maximum number of characters.</li>
+        <li><code>minlength</code> sets the minimum number of characters.</li>
+        <li><code>checked</code> pre-selects a radio button or checkbox.</li>
+        <li><code>selected</code> pre-selects an option in a drop-down list.</li>
+    </ul>
+
+</body>
+</html>
